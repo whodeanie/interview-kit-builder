@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interview-kit-builder"
+version = "0.1.0"
+description = "Build structured interview prep kits from job descriptions and resume notes."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Kerry Dean Jr." }]
+license = { text = "MIT" }
+keywords = ["career", "interview", "job-search", "resume", "ai-workflow"]
+
+[project.scripts]
+interview-kit-builder = "interview_kit_builder.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,7 @@
+Senior Software Engineer, AI Products
+
+We are hiring a full stack engineer to build production AI workflows with
+Next.js, TypeScript, Python, RAG, LLM evaluation, AWS, SQL, and customer-facing
+dashboards. Experience in healthcare, privacy, auditability, or regulated
+systems is a plus.
+

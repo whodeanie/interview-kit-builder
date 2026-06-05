@@ -1,0 +1,6 @@
+- Built production RAG workflows with citations, hybrid retrieval, and evaluation gates.
+- Shipped Next.js and TypeScript dashboards on Vercel with analytics and API routes.
+- Built Python data pipelines for sports analytics and healthcare-adjacent LLM evaluation.
+- Worked in federal AI, senior care, agtech, and HIPAA-adjacent product environments.
+- Designed retry, fallback, and validation paths around model and third-party API failures.
+
